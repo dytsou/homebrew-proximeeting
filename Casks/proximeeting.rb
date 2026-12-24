@@ -1,6 +1,6 @@
 cask "proximeeting" do
-  version "2.2.3"
-  sha256 "45bdb506fd9989080d9b691e49caa71b083f75d12d09193e4dc0e50d113f12a4"
+  version "2.3.0"
+  sha256 "223bf3fee78ef23aad86ffbfa913833b51806236fc5153b0a07556edce3d157a"
 
   url "https://github.com/dytsou/ProxiMeeting/releases/download/v#{version}/ProxiMeeting.zip"
   name "ProxiMeeting"
